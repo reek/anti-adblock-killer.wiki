@@ -1,433 +1,430 @@
+##### Upcoming changes
+* added: bg-gledai.tv
+* added: filecore.co.nz
+* added: fcore.eu
+* added: hqpdb.com
 
-<!-- = link_to_function image_tag('clearbits/comment.gif', :class => 'icon reply'), "$('reply').toggle()" if logged_in? -->
-<p></p><h3>Changelog</h3><b>Upcoming changes</b>
-<br>added: bg-gledai.tv
-<br>added: filecore.co.nz
-<br>added: fcore.eu
-<br>added: hqpdb.com
-<br>-<p></p>
+##### Version 7.0 (Apr 16, 2014)
+* added: tv.majorleaguegaming.com
+* added: imgleech.com
+* added: yellowbridge.com
+* added: oploverz.net
+* added: mydisc.net
+* added: tusfiles.net
+* fixed: Github synch filter list
+* fixed: filmovizija.com
+* fixed: codeclan.altervista.org
+* fixed: Better Stop Adblock
 
-<p><b>Version 7.0</b> (Apr 16, 2014)
-<br>added: tv.majorleaguegaming.com
-<br>added: imgleech.com
-<br>added: yellowbridge.com
-<br>added: oploverz.net
-<br>added: mydisc.net
-<br>added: tusfiles.net
-<br>fixed: Github synch filter list
-<br>fixed: filmovizija.com
-<br>fixed: codeclan.altervista.org
-<br>fixed: Better Stop Adblock</p>
+##### Version 6.9 (Mar 22, 2014)
+* added: adBuddy Script
+* added: AdUnBlock Free &amp; Premium Script
+* added: FuckAdBlock Script
+* added: bustycrush.com
+* added: sharecast.to
+* added: exashare.com
+* added: pic5you.ru
+* added: forum.thgtr.com
+* added: better-explorer.com
+* fixed: redundant rules (AAK filters)
+* fixed: livesoccerhq.com
 
-<p><b>Version 6.9</b> (Mar 22, 2014)
-<br>added: adBuddy Script
-<br>added: AdUnBlock Free &amp; Premium Script
-<br>added: FuckAdBlock Script
-<br>added: bustycrush.com
-<br>added: sharecast.to
-<br>added: exashare.com
-<br>added: pic5you.ru
-<br>added: forum.thgtr.com
-<br>added: better-explorer.com
-<br>fixed: redundant rules (AAK filters)
-<br>fixed: livesoccerhq.com</p>
+##### Version 6.8 (Fev 25, 2014)
+* added: xavboxforum.com
+* added: dramapassion.com
+* added: pic4you.ru
+* added: fichier.net
+* added: avaxhome.cc
+* added: vostfr-vf.com
+* added: prototurk.com
+* fixed: afreesms.com
+* fixed: video.kooora.com
 
-<p><b>Version 6.8</b> (Fev 25, 2014)
-<br>added: xavboxforum.com
-<br>added: dramapassion.com
-<br>added: pic4you.ru
-<br>added: fichier.net
-<br>added: avaxhome.cc
-<br>added: vostfr-vf.com
-<br>added: prototurk.com
-<br>fixed: afreesms.com
-<br>fixed: video.kooora.com</p>
+##### Version 6.7 (Fev 5, 2014)
+* added: livesoccerhq.com
+* added: pc.online143.com
+* added: forum.pac-rom.com
+* added: seekingalpha.com (by @prdonahue)
+* fixed: needrom.com
+* fixed: rtl.de (by hoshie)
 
-<p><b>Version 6.7</b> (Fev 5, 2014)
-<br>added: livesoccerhq.com
-<br>added: pc.online143.com
-<br>added: forum.pac-rom.com
-<br>added: seekingalpha.com (by @prdonahue)
-<br>fixed: needrom.com
-<br>fixed: rtl.de (by hoshie)</p>
+##### Version 6.6 (Jan 26, 2014)
+* feature: remove detect filters (does not work properly)
+* fixed: playtv.fr
 
-<p><b>Version 6.6</b> (Jan 26, 2014)
-<br>feature: remove detect filters (does not work properly)
-<br>fixed: playtv.fr</p>
+##### Version 6.5 (Jan 26, 2014)
+* code: Mutation Events to Mutation Observer (by Watilin)
+* feature: add detect Anti-Adblock Killer Filters
+* added: elahmad.com
+* added: z0r.de
+* added: rapid8.com
+* added: filmon.com
+* added: xlocker.net
+* added: 720pmkv.com
+* added: voxnow.de
+* added: rtl.de
+* added: abola.pt
+* added: sominaltvfilms.com
+* added: tek.no
+* added: akam.no
+* added: teknojobb.no
+* added: hardware.no
+* added: amobil.no
+* added: gamer.no
+* added: teknofil.no
+* added: eclypsia.com
+* fixed: filmovizija.com
+* fixed: leetgamerz.net
+* fixed: playtv.fr
 
-<p><b>Version 6.5</b> (Jan 26, 2014)
-<br>code: Mutation Events to Mutation Observer (by Watilin)
-<br>feature: add detect Anti-Adblock Killer Filters
-<br>added: elahmad.com
-<br>added: z0r.de
-<br>added: rapid8.com
-<br>added: filmon.com
-<br>added: xlocker.net
-<br>added: 720pmkv.com
-<br>added: voxnow.de
-<br>added: rtl.de
-<br>added: abola.pt
-<br>added: sominaltvfilms.com
-<br>added: tek.no
-<br>added: akam.no
-<br>added: teknojobb.no
-<br>added: hardware.no
-<br>added: amobil.no
-<br>added: gamer.no
-<br>added: teknofil.no
-<br>added: eclypsia.com
-<br>fixed: filmovizija.com
-<br>fixed: leetgamerz.net
-<br>fixed: playtv.fr</p>
+##### Version 6.4 (Jan 6, 2014)
+* code: new design nofify box
+* added: roleplayer.me
+* added: dbzog.de
+* added: notre-planete.info
+* fixed: risiko-gesundheit.de
+* fixed: maisgasolina.com
 
-<p><b>Version 6.4</b> (Jan 6, 2014)
-<br>code: new design nofify box
-<br>added: roleplayer.me
-<br>added: dbzog.de
-<br>added: notre-planete.info
-<br>fixed: risiko-gesundheit.de
-<br>fixed: maisgasolina.com</p>
+##### Version 6.3 (Dec 30, 2013)
+* added: beppegrillo.it
+* added: gaijin.at
+* added: makemehost.com
+* added: ukvarminting.com
+* added: beppegrillo.it
+* added: dailybitcoins.org
+* added: 2unlimited.info
+* added: freebitco.in
+* added: anime-shinden.info 
+* added: pregen.net
+* fixed: uptobox.com
 
-<p><b>Version 6.3</b> (Dec 30, 2013)
-<br>added: beppegrillo.it
-<br>added: gaijin.at
-<br>added: makemehost.com
-<br>added: ukvarminting.com
-<br>added: beppegrillo.it
-<br>added: dailybitcoins.org
-<br>added: 2unlimited.info
-<br>added: freebitco.in
-<br>added: anime-shinden.info 
-<br>added: pregen.net
-<br>fixed: uptobox.com</p>
+##### Version 6.2 (Dec 18, 2013)
+* added: eami.in
+* added: sporttvdireto.com (only firefox)
+* fixed: eventhubs.com
 
-<p><b>Version 6.2</b> (Dec 18, 2013)
-<br>added: eami.in
-<br>added: sporttvdireto.com (only firefox)
-<br>fixed: eventhubs.com</p>
+##### Version 6.1 (Dec 1, 2013)
+* added: free-movie-home.com
+* added: wrestletalk.net
+* added: planetaua.net
+* added: amobil.no
+* added: embed.revision3.com
+* added: en.anisearch.com
+* added: allostreaming-fr.com
+* added: eventhubs.com
+* added: boerse.bz
+* added: youmoviz.tv
 
-<p><b>Version 6.1</b> (Dec 1, 2013)
-<br>added: free-movie-home.com
-<br>added: wrestletalk.net
-<br>added: planetaua.net
-<br>added: amobil.no
-<br>added: embed.revision3.com
-<br>added: en.anisearch.com
-<br>added: allostreaming-fr.com
-<br>added: eventhubs.com
-<br>added: boerse.bz
-<br>added: youmoviz.tv</p>
+##### Version 6.0 (Nov 16, 2013)
+* added: snsw.us
+* added: mako.co.il
+* added: eami.in
+* added: yellowbridge.com
+* added: cineplanet21.com
 
-<p><b>Version 6.0</b> (Nov 16, 2013)
-<br>added: snsw.us
-<br>added: mako.co.il
-<br>added: eami.in
-<br>added: yellowbridge.com
-<br>added: cineplanet21.com</p>
+##### Version 5.9
+* thesimsresource.com
+* coder143.com
+* video.kooora.com
+* eventhubs.com
+* runningmanengsub.com
+* jheberg.net
 
-<p><b>Version 5.9</b>
-<br>thesimsresource.com
-<br>coder143.com
-<br>video.kooora.com
-<br>eventhubs.com
-<br>runningmanengsub.com
-<br>jheberg.net</p>
+##### Version 5.8
+* add new icon
+* eclypsia.com
+* viki.com
+* aadb-anti-ads-blocker-script
+* footstream.tv
 
-<p><b>Version 5.8</b>
-<br>add new icon
-<br>eclypsia.com
-<br>viki.com
-<br>aadb-anti-ads-blocker-script
-<br>footstream.tv</p>
+##### Version 5.7
+* hentaistream.com
+* mrtzcmp3.net
+* twds4e2.nation2.com
+* preemlinks.com fix
+* videotools.12pings.net
 
-<p><b>Version 5.7</b>
-<br>hentaistream.com
-<br>mrtzcmp3.net
-<br>twds4e2.nation2.com
-<br>preemlinks.com fix
-<br>videotools.12pings.net</p>
+##### Version 5.6
+* camelstyle.net
+* urlgalleries.net
+* onlyteensx.net
+* jheberg.net fix
+* journaldugeek.com
+* dizi-mag.com fix
 
-<p><b>Version 5.6</b>
-<br>camelstyle.net
-<br>urlgalleries.net
-<br>onlyteensx.net
-<br>jheberg.net fix
-<br>journaldugeek.com
-<br>dizi-mag.com fix</p>
+##### Version 5.5
+* jheberg.net
+* filmovizija.com
+* tubemonsoon.com
+* seekingalpha.com
+* kissanime.com fix
 
-<p><b>Version 5.5</b>
-<br>jheberg.net
-<br>filmovizija.com
-<br>tubemonsoon.com
-<br>seekingalpha.com
-<br>kissanime.com fix</p>
+##### Version 5.4
+* maxdebrideur.com
+* needrom.com
+* hardware.no
 
-<p><b>Version 5.4</b>
-<br>maxdebrideur.com
-<br>needrom.com
-<br>hardware.no</p>
+##### Version 5.3
+* playtv.fr
+* videofun.me (fullscreen)
+* forums.tweaktown.com 
+* eventhubs.com fix
+* dizi-mag.com fix
+* antennesport.com fix
 
-<p><b>Version 5.3</b>
-<br>playtv.fr
-<br>videofun.me (fullscreen)
-<br>forums.tweaktown.com 
-<br>eventhubs.com fix
-<br>dizi-mag.com fix
-<br>antennesport.com fix</p>
+##### Version 5.2
+* 2site.me
+* tweaktown.com
+* dizi-mag.com
 
-<p><b>Version 5.2</b>
-<br>2site.me
-<br>tweaktown.com
-<br>dizi-mag.com</p>
+##### Version 5.1
+* hdtvtuga.com
+* bee4.biz
+* filmovizija.com
 
-<p><b>Version 5.1</b>
-<br>hdtvtuga.com
-<br>bee4.biz
-<br>filmovizija.com</p>
+##### Version 5.0
+* eventhubs.com fix
+* privateinsta.com
+* gametrailers.com
+* sport-show.fr
+* vipflash.net
 
-<p><b>Version 5.0</b>
-<br>eventhubs.com fix
-<br>privateinsta.com
-<br>gametrailers.com
-<br>sport-show.fr
-<br>vipflash.net</p>
+##### Version 4.9
+* debrastagi.com
+* downparadiz.com
+* sockshare.com
 
-<p><b>Version 4.9</b>
-<br>debrastagi.com
-<br>downparadiz.com
-<br>sockshare.com</p>
+##### Version 4.8
+* Fix Auto Update Check (check updated hourly)
+* Add Anti-Adblock Killer in GM Menu (Notify User Box)
+* Create Adblock Filter List "Anti-Adblock Killer | Filters for Adblockers"
+* kissanime.com fixed (last attempt before final deletion)
+* rapidebrideur.com fixed
+* bigdownloader.com fixed
+* doatoolsita.altervista.org
+* putlocker.com
+* spedylink.tk
+* televisaofutebol.com
+* thepcspy.com
+* thebesttrainers.net
+* azcardinals.com
+* removeadblock.com
+* generation-nt.com
+* magestorm.net
+* shoegames.blogspot.kr
+* unfair.co
+* forum.gizmolord.com
+* de.adklick.net
+* bitcoins4.me
+* canhasbitcoin.com
+* enigmaboard.com
+* eventhubs.com
+* megagames.com
+* ytconv.net
+* tpmrpg.net
+* visoterra.com
+* mp32u.net
+* animecrave.com
+* catchvideo.net
+* boincstats.com
+* coursdeprofs.fr
+* mgcash.com
+* notre-planete.info
+* voyageforum.com
+* coursdeprofs.fr
 
-<p><b>Version 4.8</b>
-<br>Fix Auto Update Check (check updated hourly)
-<br>Add Anti-Adblock Killer in GM Menu (Notify User Box)
-<br>Create Adblock Filter List "Anti-Adblock Killer | Filters for Adblockers"
-<br>kissanime.com fixed (last attempt before final deletion)
-<br>rapidebrideur.com fixed
-<br>bigdownloader.com fixed
-<br>doatoolsita.altervista.org
-<br>putlocker.com
-<br>spedylink.tk
-<br>televisaofutebol.com
-<br>thepcspy.com
-<br>thebesttrainers.net
-<br>azcardinals.com
-<br>removeadblock.com
-<br>generation-nt.com
-<br>magestorm.net
-<br>shoegames.blogspot.kr
-<br>unfair.co
-<br>forum.gizmolord.com
-<br>de.adklick.net
-<br>bitcoins4.me
-<br>canhasbitcoin.com
-<br>enigmaboard.com
-<br>eventhubs.com
-<br>megagames.com
-<br>ytconv.net
-<br>tpmrpg.net
-<br>visoterra.com
-<br>mp32u.net
-<br>animecrave.com
-<br>catchvideo.net
-<br>boincstats.com
-<br>coursdeprofs.fr
-<br>mgcash.com
-<br>notre-planete.info
-<br>voyageforum.com
-<br>coursdeprofs.fr</p>
+##### Version 4.7
+* kissanime.com fixed (Display only player)
+* estadiofutebol.com
+* casadossegredos.tv
+* tvdez.com
+* desportogratis.com
 
-<p><b>Version 4.7</b>
-<br>kissanime.com fixed (Display only player)
-<br>estadiofutebol.com
-<br>casadossegredos.tv
-<br>tvdez.com
-<br>desportogratis.com</p>
+##### Version 4.6
+* fshost.me
 
-<p><b>Version 4.6</b>
-<br>fshost.me</p>
+##### Version 4.5
+* antiblock.org fixed
+* adfly (remove event unbeforeunload)
+* kissanime.com fixed
+* allsoftinone.com
+* zeb89.altervista.org
+* romulation.net
+* freeallmusic.info
 
-<p><b>Version 4.5</b>
-<br>antiblock.org fixed
-<br>adfly (remove event unbeforeunload)
-<br>kissanime.com fixed
-<br>allsoftinone.com
-<br>zeb89.altervista.org
-<br>romulation.net
-<br>freeallmusic.info</p>
+##### Version 4.4
+* kissanime.com Fixed (Display only player)
+* ecchi.animeron.tv
+* imgboo.me
+* antennesport.com (Only Firefox)
 
-<p><b>Version 4.4</b>
-<br>kissanime.com Fixed (Display only player)
-<br>ecchi.animeron.tv
-<br>imgboo.me
-<br>antennesport.com (Only Firefox)</p>
+##### Version 4.3
+* kissanime.com Fixed (Display only player)
+* backin.net
 
-<p><b>Version 4.3</b>
-<br>kissanime.com Fixed (Display only player)
-<br>backin.net</p>
+##### Version 4.2
+* kissanime.com Fixed (Display only player)
+* up-flow.org
+* mwfiles.net
 
-<p><b>Version 4.2</b>
-<br>kissanime.com Fixed (Display only player)
-<br>up-flow.org
-<br>mwfiles.net</p>
+##### Version 4.1
+* kissanime.com Fixed
+* exrapidleech.info Fixed
+* elahmad.com Fixed
 
-<p><b>Version 4.1</b>
-<br>kissanime.com Fixed
-<br>exrapidleech.info Fixed
-<br>elahmad.com Fixed</p>
+##### Version 4.0
+* forum.gamespowerita.com Fixed
+* teknogods.com
+* aseanlegacy.net
+* dreamer.weboptime.com
+* webfilmek-sorozatok.blogspot.hu
 
-<p><b>Version 4.0</b>
-<br>forum.gamespowerita.com Fixed
-<br>teknogods.com
-<br>aseanlegacy.net
-<br>dreamer.weboptime.com
-<br>webfilmek-sorozatok.blogspot.hu</p>
+##### Version 3.9
+* gamespowerita.com Fixed
+* fileice.net
+* filmovizija.com
+* nosteam.ro
+* openrunner.com
+* chine-informations.com
+* easybillets.com
+* spox.fr
+* yovoyages.com
+* tv3.co.nz
+* freesportsbet.com
+* primeshare.tv
+* leaguesecretary.com
+* theweatherspace.com
+* wakanim.tv
+* debrideurstream.fr
+* aidemu.fr
+* vgunetwork.com
 
-<p><b>Version 3.9</b>
-<br>gamespowerita.com Fixed
-<br>fileice.net
-<br>filmovizija.com
-<br>nosteam.ro
-<br>openrunner.com
-<br>chine-informations.com
-<br>easybillets.com
-<br>spox.fr
-<br>yovoyages.com
-<br>tv3.co.nz
-<br>freesportsbet.com
-<br>primeshare.tv
-<br>leaguesecretary.com
-<br>theweatherspace.com
-<br>wakanim.tv
-<br>debrideurstream.fr
-<br>aidemu.fr
-<br>vgunetwork.com</p>
+##### Version 3.8
+* @exclude chromeactions.com
+* realamateurwivesandgirlfriends.pornblogy.com
+* d3brid4y0u.info
 
-<p><b>Version 3.8</b>
-<br>@exclude chromeactions.com
-<br>realamateurwivesandgirlfriends.pornblogy.com
-<br>d3brid4y0u.info</p>
+##### Version 3.7
+* kissanime.com Fixed
+* go4up.com Fixed
 
-<p><b>Version 3.7</b>
-<br>kissanime.com Fixed
-<br>go4up.com Fixed</p>
+##### Version 3.6
+* kissanime.com Fixed
+* ziddu.com (redirect to captcha)
+* jkanime.net
 
-<p><b>Version 3.6</b>
-<br>kissanime.com Fixed
-<br>ziddu.com (redirect to captcha)
-<br>jkanime.net</p>
+##### Version 3.5
+* Add Auto Check Update (every 8 hours)
+* Add Grant Metadata Block
 
-<p><b>Version 3.5</b>
-<br>Add Auto Check Update (every 8 hours)
-<br>Add Grant Metadata Block</p>
+##### Version 3.4
+* freegamehosting.nl
+* osoarcade.com
+* mix.dj
+* watcharab.com
+* scan-manga.com
+* instantmanga.com
+* streamzzz.com
+* girafeshow.tv
+* automobile-sportive.com
 
-<p><b>Version 3.4</b>
-<br>freegamehosting.nl
-<br>osoarcade.com
-<br>mix.dj
-<br>watcharab.com
-<br>scan-manga.com
-<br>instantmanga.com
-<br>streamzzz.com
-<br>girafeshow.tv
-<br>automobile-sportive.com</p>
+##### Version 3.3
+* urlink.at
+* priva.us
+* picload.org
+* elahmad.com
+* filesdld.com Fixed
+* Notify User Box (New Style)
+* Secure Update Fixed
 
-<p><b>Version 3.3</b>
-<br>urlink.at
-<br>priva.us
-<br>picload.org
-<br>elahmad.com
-<br>filesdld.com Fixed
-<br>Notify User Box (New Style)
-<br>Secure Update Fixed</p>
+##### Version 3.2
+* go.phpnulledscripts.com
+* picstwist.com
 
-<p><b>Version 3.2</b>
-<br>go.phpnulledscripts.com
-<br>picstwist.com</p>
+##### Version 3.1
+* kissanime.com (Fixed for Firefox &amp; Chrome)
+* topzone.lt
+* file4go.com
+* cp-g.net
+* Add feature Notify User Box (Add Filters for AdBlocker)
 
-<p><b>Version 3.1</b>
-<br>kissanime.com (Fixed for Firefox &amp; Chrome)
-<br>topzone.lt
-<br>file4go.com
-<br>cp-g.net
-<br>Add feature Notify User Box (Add Filters for AdBlocker)</p>
+##### Version 3.0
+* 9.bb
+* u.bb
+* j.gs
+* q.gs
+* filesdld.com
+* Fix feature Notify User Box
 
-<p><b>Version 3.0</b>
-<br>9.bb
-<br>u.bb
-<br>j.gs
-<br>q.gs
-<br>filesdld.com
-<br>Fix feature Notify User Box</p>
+##### Version 2.9
+* Fix various bugs
 
-<p><b>Version 2.9</b>
-<br>Fix various bugs</p>
+##### Version 2.8
+* kissanime.com Fixed
 
-<p><b>Version 2.8</b>
-<br>kissanime.com Fixed</p>
+##### Version 2.7
+* becompta.be
+* ebookdz.com
+* theliverugby.com
+* materiel-informatique.be
+* ppsmania.fr
+* scifi-movies.com
+* streamupload.org
+* tous-sports.tv
+* pro-sport.ws
+* pro-ddl.ws
+* leetgamerz.net fix for others browsers
 
-<p><b>Version 2.7</b>
-<br>becompta.be
-<br>ebookdz.com
-<br>theliverugby.com
-<br>materiel-informatique.be
-<br>ppsmania.fr
-<br>scifi-movies.com
-<br>streamupload.org
-<br>tous-sports.tv
-<br>pro-sport.ws
-<br>pro-ddl.ws
-<br>leetgamerz.net fix for others browsers</p>
+##### Version 2.6
+* interfans.org/forum
+* risiko-gesundheit.de Fixed
 
-<p><b>Version 2.6</b>
-<br>interfans.org/forum
-<br>risiko-gesundheit.de Fixed</p>
+##### Version 2.5
+* kissanime.com
+* 360haven.com Fixed
 
-<p><b>Version 2.5</b>
-<br>kissanime.com
-<br>360haven.com Fixed</p>
+##### Version 2.4
+* xxxdownloadsfree.blogspot.kr
+* 360haven.com
 
-<p><b>Version 2.4</b>
-<br>xxxdownloadsfree.blogspot.kr
-<br>360haven.com</p>
+##### Version 2.3
+* receive-sms.com
+* bokepspot.com
+* afreesms.com
+* youwatch.org
+* btcflow.net
+* bitcointree.net
+* fightnext.com
+* bitcoiner.net
+* drivearabia.com
+* nowvideo.ch
+* youwatch.org
+* leetgamerz.net
 
-<p><b>Version 2.3</b>
-<br>receive-sms.com
-<br>bokepspot.com
-<br>afreesms.com
-<br>youwatch.org
-<br>btcflow.net
-<br>bitcointree.net
-<br>fightnext.com
-<br>bitcoiner.net
-<br>drivearabia.com
-<br>nowvideo.ch
-<br>youwatch.org
-<br>leetgamerz.net</p>
+##### Version 2.2
+* risiko-gesundheit.de
+* leetgamerz.net
+* codeclan.altervista.org
 
-<p><b>Version 2.2</b>
-<br>risiko-gesundheit.de
-<br>leetgamerz.net
-<br>codeclan.altervista.org</p>
+##### Version 2.1
+* gooddrama.net
+* anti-ad-blocker.blogspot.kr
+* ryanteck.org.uk
+* ilix.in
+* Add feature Notify User Box
 
-<p><b>Version 2.1</b>
-<br>gooddrama.net
-<br>anti-ad-blocker.blogspot.kr
-<br>ryanteck.org.uk
-<br>ilix.in
-<br>Add feature Notify User Box</p>
+##### Version 2.0
+* added: skippyfile.com
+* added: upshare.org
+* added: gamehack.eu
+* added: raw.senmanga.com
+* added: adf.ly
+* added: antiblock.org V3 &amp; V2
+* added: more others websites
+* fork: "Anti-AntiBlock Plus 2.1" by InfinityCoding
 
-<p><b>Version 2.0</b>
-<br>added: skippyfile.com
-<br>added: upshare.org
-<br>added: gamehack.eu
-<br>added: raw.senmanga.com
-<br>added: adf.ly
-<br>added: antiblock.org V3 &amp; V2
-<br>added: more others websites
-<br>fork: "Anti-AntiBlock Plus 2.1" by InfinityCoding</p>
-
-<p><b>Version 1.xx</b>
-<br>added: antiblock v2 and v3
-<br>added: adf.ly
-<br>added: more others websites</p>
+##### Version 1.xx
+* added: antiblock v2 and v3
+* added: adf.ly
+* added: more others websites
 
