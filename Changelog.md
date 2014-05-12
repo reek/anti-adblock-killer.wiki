@@ -1,4 +1,7 @@
 ##### Upcoming changes
+* added: ftlwiki.com
+* added: seguridadwireless.es
+* added: tout-gratuit.be
 * added: bg-gledai.tv
 * added: filecore.co.nz
 * added: fcore.eu
