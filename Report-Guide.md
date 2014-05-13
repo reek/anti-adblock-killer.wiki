@@ -45,5 +45,5 @@ EasyList + Anti-Adblock Killer | Filters for Adblockers</pre>
 
 ## Report now
 * On [Userscripts.org](http://userscripts.org/topics/new?script_id=155840)
-* On [Github](https://github.com/reek/anti-adblock-killer/issues/new)
+* On [Github.com](https://github.com/reek/anti-adblock-killer/issues/new)
 
