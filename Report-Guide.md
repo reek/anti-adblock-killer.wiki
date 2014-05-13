@@ -24,7 +24,7 @@
 * Your adblocker software
 
 
-##### Step 5 - Adblock filter subscriptions
+##### Step 5 - Adblock filters subscriptions
 * Your Lists
 
 
