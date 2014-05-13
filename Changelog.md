@@ -1,9 +1,9 @@
 ##### Upcoming changes
-* New: hosted on Greasefork.org
-* New: hosted on Openuserjs.org
-* New: hosted on Github.com
-* New: support Tampermonkey (Opera)
-* New: feature detect Anti-Adblock Killer Filters
+* New: Anti-Adblock Killer on Greasefork.org
+* New: Anti-Adblock Killer on Openuserjs.org
+* New: Anti-Adblock Killer on Github.com
+* Add: support Tampermonkey (Opera)
+* Add: feature detect Anti-Adblock Killer Filters
 * Add: ftlwiki.com
 * Add: eami.in
 * Add: seguridadwireless.es
@@ -18,6 +18,8 @@
 * Fix: GM_registerMenuCommand on Scriptish
 * Fix: MutationObserver
 * Fix: updateURL and downloadURL
+* Fix: auto check update
+* Fix: core script
 
 ##### Version 7.0 (Apr 16, 2014)
 * Add: tv.majorleaguegaming.com
@@ -64,11 +66,11 @@
 * Fix: rtl.de (by hoshie)
 
 ##### Version 6.6 (Jan 26, 2014)
-* Feature: delete detect Anti-Adblock Killer Filters (does not work properly)
+* Del: feature detect Anti-Adblock Killer Filters (does not work properly)
 * Fix: playtv.fr
 
 ##### Version 6.5 (Jan 26, 2014)
-* Feature: add detect Anti-Adblock Killer Filters
+* Add: feature detect Anti-Adblock Killer Filters
 * Add: elahmad.com
 * Add: z0r.de
 * Add: rapid8.com
@@ -198,11 +200,11 @@
 * Add: filmovizija.com
 
 ##### Version 5.0 (Sep 14, 2013)
-* Fix: eventhubs.com
 * Add: privateinsta.com
 * Add: gametrailers.com
 * Add: sport-show.fr
 * Add: vipflash.net
+* Fix: eventhubs.com
 
 ##### Version 4.9 (Sep 12, 2013)
 * Add: debrastagi.com
@@ -210,9 +212,8 @@
 * Add: sockshare.com
 
 ##### Version 4.8 (Sep 7, 2013)
-* Feature: fix auto update check (check updated hourly)
-* Feature: add GM menu command (notify user box)
-* Feature: create filters list "Anti-Adblock Killer | Filters for Adblockers"
+* Add: GM menu command (notify user box)
+* Add: create filters list "Anti-Adblock Killer | Filters for Adblockers"
 * Add: doatoolsita.altervista.org
 * Add: putlocker.com
 * Add: spedylink.tk
@@ -247,6 +248,7 @@
 * Fix: kissanime.com
 * Fix: rapidebrideur.com
 * Fix: bigdownloader.com
+* Fix: auto update check (check updated hourly)
 
 ##### Version 4.7 (Sep 3, 2013)
 * Add: estadiofutebol.com
@@ -329,8 +331,8 @@
 * Fix: kissanime.com
 
 ##### Version 3.5 (Aug 18, 2013)
-* Feature: add auto check update (every 8 hours)
-* Add: add grant metadata block
+* Add: auto check update (every 8 hours)
+* Add: @grant
 
 ##### Version 3.4 (Aug 17, 2013)
 * Add: freegamehosting.nl
@@ -344,13 +346,13 @@
 * Add: automobile-sportive.com
 
 ##### Version 3.3 (Aug 15, 2013)
-* Feature: edit style notification box
 * Add: urlink.at
 * Add: priva.us
 * Add: picload.org
 * Add: elahmad.com
 * Fix: filesdld.com
-* Fix: add https to updateURL and downloadURL
+* Fix: updateURL and downloadURL on SSL
+* Edit: style notification box
 
 ##### Version 3.2 (Aug 14, 2013)
 * Add: go.phpnulledscripts.com
@@ -368,7 +370,7 @@
 * Add: j.gs
 * Add: q.gs
 * Add: filesdld.com
-* Feature: edit notification box
+* Edit: notification box
 
 ##### Version 2.9 (Aug 10, 2013)
 * Fix: various bugs
@@ -421,7 +423,7 @@
 * Add: codeclan.altervista.org
 
 ##### Version 2.1 (Aug 4, 2013)
-* Feature: add notification box
+* Add: notification box
 * Add: gooddrama.net
 * Add: anti-ad-blocker.blogspot.kr
 * Add: ryanteck.org.uk
