@@ -1,15 +1,17 @@
-## /!\ Important /!\
+## /!\ IMPORTANT /!\
 > I created this guide in order to avoid asking each time the user some information that I have ever needed to know in order to best treat your request.
 
 > If you do not spend 5 minutes why I spend hours looking around for a solution for you.
 
 
-## Helpful
-##### Step 1 - Link
-* Page contains anti adblock protection
+## 
+##### Row 1
+* Link Page contains anti-adblock
 
-##### Step 2 - Make screenshot
-* [Windows (Snipping Tool)](http://windows.microsoft.com/en-us/windows7/products/features/snipping-tool)
+##### Step 2 - Take screenshot
+
+* [Windows (Snipping Tool)](http://www.take-a-screenshot.org/)
+
 * [Firefox Add-On Fireshot](https://addons.mozilla.org/en-us/firefox/addon/fireshot/)
 * [Chrome Add-On Fireshot](https://chrome.google.com/webstore/detail/capture-webpage-screensho/mcbpblocgmgfnpjjppndjkmgjaogfceg)
 
