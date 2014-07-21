@@ -11,7 +11,7 @@
 3. Your browser
 4. Your script manager
 5. Your adblocker
-6. Your adblock lists
+6. Your filterlists
 
 
 ## Exemple
