@@ -4,25 +4,11 @@
 > If you do not spend 5 minutes why I spend hours looking around for a solution for you.
 
 
-
-### Step 1 - Take screenshot
-* Here is how to take a screenshot -> [tutoriel](http://www.take-a-screenshot.org/)
-
-Using Add-On
-+ [Firefox (Fireshot)](https://addons.mozilla.org/en-us/firefox/addon/fireshot/)
-+ [Chrome (Fireshot)](https://chrome.google.com/webstore/detail/capture-webpage-screensho/mcbpblocgmgfnpjjppndjkmgjaogfceg)
-
-
-### Step 2 - Upload screenshot 
-* use http://imgur.com/ to host the screenshot
-
-
-
 ## Necessary informations
 * Link Page contains anti-adblock
 * One screenshot or more if necessary
-  1.
-  2.
+  * How take screenshot: http://www.take-a-screenshot.org/
+  * Host screenshot on: http://imgur.com/
 * Your browser
 * Your script manager
 * Your adblocker
