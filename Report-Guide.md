@@ -3,16 +3,18 @@
 
 > If you do not spend 5 minutes why I spend hours looking around for a solution for you.
 
-##### Step 1 - Take screenshot 
-+ [Tutoriel](http://www.take-a-screenshot.org/)
+
+
+### Step 1 - Take screenshot
+* Here is how to take a screenshot -> [tutoriel](http://www.take-a-screenshot.org/)
 
 Using Add-On
-+ [Firefox Add-On Fireshot](https://addons.mozilla.org/en-us/firefox/addon/fireshot/)
-+ [Chrome Add-On Fireshot](https://chrome.google.com/webstore/detail/capture-webpage-screensho/mcbpblocgmgfnpjjppndjkmgjaogfceg)
++ [Firefox (Fireshot)](https://addons.mozilla.org/en-us/firefox/addon/fireshot/)
++ [Chrome (Fireshot)](https://chrome.google.com/webstore/detail/capture-webpage-screensho/mcbpblocgmgfnpjjppndjkmgjaogfceg)
 
 
-##### Step 2 - Upload screenshot 
-* http://imgur.com/
+### Step 2 - Upload screenshot 
+* use http://imgur.com/ to host the screenshot
 
 
 
@@ -22,7 +24,7 @@ Using Add-On
 * Your browser
 * Your script manager
 * Your adblocker
-* Your lists
+* Your adblock lists
 
 
 ## Exemple
