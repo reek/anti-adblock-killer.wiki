@@ -5,7 +5,7 @@
 
 
 ## Necessary
-1. Link Page contains anti-adblock
+1. Link page contains anti-adblock
 2. One screenshot or more if necessary
  1. Take screenshot: http://www.take-a-screenshot.org/
  2. Host screenshot: http://imgur.com/
