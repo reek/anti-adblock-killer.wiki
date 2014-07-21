@@ -3,14 +3,6 @@
 
 > If you do not spend 5 minutes why I spend hours looking around for a solution for you.
 
-
-## 
-##### Row 1
-* Link Page contains anti-adblock
-
-##### Row 2
-* One screenshot or more if necessary
-
 ##### Step 1 - Take screenshot 
 * [Tutoriel](http://www.take-a-screenshot.org/)
 
@@ -23,16 +15,13 @@ Using Add-On
 * http://imgur.com/
 
 
-##### Row 3
+
+## Necessary informations
+* Link Page contains anti-adblock
+* One screenshot or more if necessary
 * Your browser
-
-##### Row 4
 * Your script manager
-
-##### Row 5
 * Your adblocker
-
-##### Row 6 - 
 * Your lists
 
 
