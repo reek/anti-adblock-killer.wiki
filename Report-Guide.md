@@ -4,7 +4,7 @@
 > If you do not spend 5 minutes why I spend hours looking around for a solution for you.
 
 
-## Necessary informations
+## Necessary
 1. Link Page contains anti-adblock
 2. One screenshot or more if necessary
  1. Take screenshot: http://www.take-a-screenshot.org/
