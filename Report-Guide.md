@@ -8,26 +8,32 @@
 ##### Row 1
 * Link Page contains anti-adblock
 
-##### Step 2 - Take screenshot
+##### Row 2
+* One screenshot or more if necessary
 
-* [Windows (Snipping Tool)](http://www.take-a-screenshot.org/)
+##### Step 1 - Take screenshot 
+* [Tutoriel](http://www.take-a-screenshot.org/)
 
+Using Add-On
 * [Firefox Add-On Fireshot](https://addons.mozilla.org/en-us/firefox/addon/fireshot/)
 * [Chrome Add-On Fireshot](https://chrome.google.com/webstore/detail/capture-webpage-screensho/mcbpblocgmgfnpjjppndjkmgjaogfceg)
 
 
-##### Step 3 - Upload screenshot
+##### Step 2 - Upload screenshot 
 * http://imgur.com/
 
 
-##### Step 4 - Software installed
+##### Row 3
 * Your browser
-* Your manager userscript
-* Your adblocker software
 
+##### Row 4
+* Your script manager
 
-##### Step 5 - Adblock filters subscriptions
-* Your Lists
+##### Row 5
+* Your adblocker
+
+##### Row 6 - 
+* Your lists
 
 
 ## Exemple
@@ -47,5 +53,5 @@ EasyList + Anti-Adblock Killer | Filters for Adblockers</pre>
 
 ## Report now
 * On [Github.com](https://github.com/reek/anti-adblock-killer/issues/new)
-* On [Userscripts.org](http://userscripts.org:8080/topics/new?script_id=155840)
+
 
