@@ -21,6 +21,8 @@ Using Add-On
 ## Necessary informations
 * Link Page contains anti-adblock
 * One screenshot or more if necessary
+  1.
+  2.
 * Your browser
 * Your script manager
 * Your adblocker
