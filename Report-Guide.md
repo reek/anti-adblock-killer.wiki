@@ -7,8 +7,8 @@
 ## Necessary informations
 * Link Page contains anti-adblock
 * One screenshot or more if necessary
-  * How take screenshot: http://www.take-a-screenshot.org/
-  * Host screenshot on: http://imgur.com/
+  + Take screenshot: http://www.take-a-screenshot.org/
+  + Host screenshot: http://imgur.com/
 * Your browser
 * Your script manager
 * Your adblocker
