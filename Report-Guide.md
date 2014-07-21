@@ -5,14 +5,14 @@
 
 
 ## Necessary informations
-* Link Page contains anti-adblock
-* One screenshot or more if necessary
-  + Take screenshot: http://www.take-a-screenshot.org/
-  + Host screenshot: http://imgur.com/
-* Your browser
-* Your script manager
-* Your adblocker
-* Your adblock lists
+1. Link Page contains anti-adblock
+2. One screenshot or more if necessary
+  1. Take screenshot: http://www.take-a-screenshot.org/
+  2. Host screenshot: http://imgur.com/
+3. Your browser
+4. Your script manager
+5. Your adblocker
+6. Your adblock lists
 
 
 ## Exemple
