@@ -4,11 +4,11 @@
 > If you do not spend 5 minutes why I spend hours looking around for a solution for you.
 
 ##### Step 1 - Take screenshot 
-* [Tutoriel](http://www.take-a-screenshot.org/)
++ [Tutoriel](http://www.take-a-screenshot.org/)
 
 Using Add-On
-* [Firefox Add-On Fireshot](https://addons.mozilla.org/en-us/firefox/addon/fireshot/)
-* [Chrome Add-On Fireshot](https://chrome.google.com/webstore/detail/capture-webpage-screensho/mcbpblocgmgfnpjjppndjkmgjaogfceg)
++ [Firefox Add-On Fireshot](https://addons.mozilla.org/en-us/firefox/addon/fireshot/)
++ [Chrome Add-On Fireshot](https://chrome.google.com/webstore/detail/capture-webpage-screensho/mcbpblocgmgfnpjjppndjkmgjaogfceg)
 
 
 ##### Step 2 - Upload screenshot 
