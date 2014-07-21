@@ -7,7 +7,7 @@
 1. Link page contains anti-adblock
 2. One screenshot
  1. Take screenshot on: [windows](http://www.7tutorials.com/how-use-snipping-tool) or [others](http://www.take-a-screenshot.org/)
- 2. Host screenshot on: http://imgur.com/
+ 2. Host screenshot on: [Imgur](http://imgur.com/) or [Imgbox](http://imgbox.com/)
 3. Your browser
 4. Your script manager
 5. Your adblocker
