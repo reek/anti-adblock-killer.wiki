@@ -31,5 +31,5 @@ EasyList + Anti-Adblock Killer | Filters for Adblockers</pre>
 
 ## Report now
 * On [Github.com](https://github.com/reek/anti-adblock-killer/issues/new)
-
+* On [Greasyfork.org](https://greasyfork.org/forum/post/discussion?script=735)
 
