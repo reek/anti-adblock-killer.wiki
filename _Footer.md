@@ -1,0 +1,1 @@
+![https://raw.githubusercontent.com/reek/anti-adblock-killer/master/img/header.png](https://raw.githubusercontent.com/reek/anti-adblock-killer/master/img/header.png)
