@@ -1,3 +1,5 @@
+![https://raw.githubusercontent.com/reek/anti-adblock-killer/master/img/header.png](https://raw.githubusercontent.com/reek/anti-adblock-killer/master/img/header.png)
+
 ## /!\ IMPORTANT /!\
 > I created this guide in order to avoid asking each time the user some information that I have ever needed to know in order to best treat your request.
 > If you do not spend 5 minutes why I spend hours looking around for a solution for you.
