@@ -28,7 +28,7 @@ http://s3.amazonaws.com/uso_ss/22673/large.PNG?1375885230
 Mozila Firefox
 Greasemonkey
 Adblock Plus
-EasyList + Anti-Adblock Killer | Filters for Adblockers</pre>
+EasyList + AakList
 
 
 ## Report now
