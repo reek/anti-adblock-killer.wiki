@@ -28,7 +28,7 @@ Mozila Firefox
 Greasemonkey
 Adblock Plus
 EasyList + AakList
-
+</pre>
 
 ## Report now
 * On [Github.com](https://github.com/reek/anti-adblock-killer/issues/new)
