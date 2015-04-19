@@ -23,8 +23,8 @@
 ##### Message
 <pre>
 http://antiblock.org/?p=v3&amp;demo
-http://s3.amazonaws.com/uso_ss/22673/large.PNG?1375885230
-Mozila Firefox
+http://imgur.com/pZHKqXy
+Mozilla Firefox
 Greasemonkey
 Adblock Plus
 EasyList + AakList
