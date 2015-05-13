@@ -1,5 +1,5 @@
 ## Supported Sites
-* Source Code: type ctrl+u copy, past on https://gist.github.com/
-* Extensions: text list or screenshot
-* Userscripts: text list or screenshot
-* Blocked Resources: text list or screenshot
+* Source Code: type ctrl+u and copy code, past on https://gist.github.com/
+* Extensions: text list or screenshot http://imgur.com/
+* Userscripts: text list or screenshot http://imgur.com/
+* Blocked Resources: text list or screenshot http://imgur.com/
