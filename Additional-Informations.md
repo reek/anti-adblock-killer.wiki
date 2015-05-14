@@ -17,5 +17,5 @@
 Source Code: http://paste2.org/D4J8fAwh
 Extensions: Adblock, Tampermonkey, etc...
 Userscripts: Anti-Adblock Killer, AntiAdware, Adsbypasser, etc...
-</pre>
 Blocked Resources: http://imgur.com/xsMjGvC
+</pre>
