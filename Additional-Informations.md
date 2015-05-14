@@ -1,11 +1,21 @@
-## Additional Informations
+## How to do
 1. Source Code:
   1. Type ctrl+u
   2. Copy code
-  3. Past on https://gist.github.com/
-2. Extensions: text list or screenshot http://imgur.com/
-3. Userscripts: text list or screenshot http://imgur.com/
-4. Blocked Resources: text list or screenshot http://imgur.com/
-  1. Adblock Plus + Element Hiding Helper: Ctrl+shift+v (Only Firefox)
+  3. Past on https://gist.github.com/ or http://paste2.org/
+2. Extensions: text list or screenshot
+3. Userscripts: text list or screenshot
+4. Blocked Resources: text list or screenshot
+  1. Adblock Plus + Element Hiding Helper: Type ctrl+shift+v (Only Firefox)
   2. Adblock: Click on Adblock icon -> Show the resource list
   3. uBlock: Click on uBlock icon -> table icon (Go to request log) -> refresh page
+
+> ##### Image Host: http://imgur.com/ or http://imgbox.com/
+
+## Exemple:
+<pre>
+Source Code: http://paste2.org/D4J8fAwh
+Extensions: Adblock, Tampermonkey, etc...
+Userscripts: Anti-Adblock Killer, AntiAdware, Adsbypasser, etc...
+</pre>
+Blocked Resources: http://imgur.com/xsMjGvC
