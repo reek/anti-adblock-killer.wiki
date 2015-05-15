@@ -12,7 +12,7 @@
 
 > ##### Image Host: http://imgur.com/ or http://imgbox.com/
 
-## Exemple:
+## Exemple
 <pre>
 Source Code: http://paste2.org/D4J8fAwh
 Extensions: Adblock, Tampermonkey, etc...
