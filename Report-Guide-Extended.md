@@ -1,4 +1,4 @@
-![https://raw.githubusercontent.com/reek/anti-adblock-killer/master/img/header.png](https://raw.githubusercontent.com/reek/anti-adblock-killer/master/img/header.png)
+![https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/header.png](https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/header.png)
 
 ## Necessary
 1. Source Code:
