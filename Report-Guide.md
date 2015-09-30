@@ -15,7 +15,7 @@
 6. Your filterlists
 
 
-## Exemple
+## Example
 
 ##### Title
 <pre>antiblock.org</pre>
