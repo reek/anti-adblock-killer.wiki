@@ -1,6 +1,6 @@
 ![https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/header.png](https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/header.png)
 
-## Necessary
+## Require
 1. Source Code:
   1. Type ctrl+u
   2. Copy code
