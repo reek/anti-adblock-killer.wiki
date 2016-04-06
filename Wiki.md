@@ -1,5 +1,3 @@
-## Wiki
-
 ###AakList
 - [[How to add/update]]
 - [Writing filters](https://adblockplus.org/en/filters)
