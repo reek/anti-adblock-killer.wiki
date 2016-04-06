@@ -1,4 +1,4 @@
-#How to add or update
+![https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/img/header.png](https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/header.png)
 
 ##URL
 <code>https://raw.github.com/reek/anti-adblock-killer/master/anti-adblock-killer-filters.txt</code>
