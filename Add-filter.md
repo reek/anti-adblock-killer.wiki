@@ -17,5 +17,5 @@ Options -> My filters
 
 ##AdGuard Adblocker (browser extension)
 <pre>
-AdGuard settings -> User filter -> Add new rule
+Settings -> User filter -> Add new rule
 </pre>
