@@ -2,7 +2,7 @@
 
 ###FilterList
 - [[How to add or update]]
-- [[How to add custom filter]]
+- [[Add custom filter]]
 - [Writing filters](https://adblockplus.org/en/filters)
 - [Filters explained](https://adblockplus.org/en/filter-cheatsheet)
 
