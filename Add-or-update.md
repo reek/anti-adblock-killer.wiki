@@ -6,37 +6,37 @@
 ##Adblock
 ####Add
 <pre>
-Options -> Filterlist -> Custom filter lists -> Enter a AakList URL and click "Subscribe"
+Options -> Filterlist -> Custom filter lists -> Enter AakList URL -> Subscribe
 </pre>
 ####Update
 <pre>
-Options -> Filterlist -> Click "Update now"
+Options -> Filterlist -> Update now
 </pre>
 
 ##Adblock Plus
 ####Add
 <pre>
-Options -> Filter lists -> Add filter subscription -> Enter a AakList URL and click "Add"
+Options -> Filter lists -> Add filter subscription -> Enter AakList URL -> Add
 </pre>
 ####Update
 <pre>
-Options -> Filter lists -> Click "Update now"
+Options -> Filter lists -> Update now
 </pre>
 
 ##uBlock Origin
 ####Add
 <pre>
-Options -> 3rd-party-filters -> Enable AakList and apply changes
+Options -> 3rd-party-filters -> Enable AakList -> Apply changes
 </pre>
 ####Update
 <pre>
-Options -> 3rd-party-filters -> Click "Update now"
+Options -> 3rd-party-filters -> Update now
 </pre>
 
 ##AdGuard Adblocker (browser extension)
 ####Add
 <pre>
-AdGuard settings -> Ad blocker -> All filters -> Other -> Enable AakList and save changes
+AdGuard settings -> Ad blocker -> All filters -> Other -> Enable AakList -> Save changes
 </pre>
 ####Update
 <pre>
