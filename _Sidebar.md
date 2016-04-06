@@ -1,4 +1,4 @@
-[[[https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer-icon.png|alt="Logo"|height=210px|width=210px]]]()
+[[[https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer-icon.png|alt="Logo"|height=128px|width=128px]]]()
 
 Data-Driven Documents
 ===============
@@ -16,20 +16,4 @@ Data-Driven Documents
 
 ###[[API Reference]]
 - [[Core]]
-- [[Scales]]
-- [[SVG]]
-- [[Time]]
-- [[Layouts]]
-- [[Geo]]
-- [[Geometry]]
-- [[Behaviors]]
 
-###Translations (unofficial)
-- [한국어](/zziuni/d3/wiki)
-- [日本語](/mbostock/d3/wiki/JP-Home)
-- [简体中文](/mbostock/d3/wiki/CN-Home)
-- [繁體中文](/mbostock/d3/wiki/TW-Home)
-- [Русский](/mbostock/d3/wiki/API-Reference-\(русскоязычная-версия\))
-- [Türkçe](/ahmetkurnaz/d3/wiki)
-- [Indonesian](/widiantonugroho/d3/wiki)
-- [Português](/jeanbauer/d3/wiki)
