@@ -1,8 +1,9 @@
 ###AakList
-- [[Writing rules]] 
-- [[How to add/update]] 
+- [[How to add/update]]
+- [Writing filters](https://adblockplus.org/en/filters)
+- [Filters explained](https://adblockplus.org/en/filter-cheatsheet)
 
 ###AakScript
 - [[Writing rules]] 
-- [[How to add/update]] 
+- [[API]] 
 
