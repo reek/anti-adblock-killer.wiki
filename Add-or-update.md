@@ -36,9 +36,9 @@ Options -> 3rd-party-filters -> Update now
 ##AdGuard Adblocker (browser extension)
 ####Add
 <pre>
-AdGuard settings -> Ad blocker -> All filters -> Other -> Enable AakList -> Save changes
+Settings -> Ad blocker -> All filters -> Other -> Enable AakList -> Save changes
 </pre>
 ####Update
 <pre>
-AdGuard settings -> Ad blocker -> Check for filter updates
+Settings -> Ad blocker -> Check for filter updates
 </pre>
