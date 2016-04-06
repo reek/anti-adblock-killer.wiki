@@ -1,7 +1,7 @@
 ![https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/img/header.png](https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/header.png)
 
 ###FilterList
-- [[How to add or update]]
+- [[Add or update]]
 - [[Add custom filter]]
 - [Writing filters](https://adblockplus.org/en/filters)
 - [Filters explained](https://adblockplus.org/en/filter-cheatsheet)
