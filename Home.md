@@ -7,6 +7,7 @@
 - [Filters explained](https://adblockplus.org/en/filter-cheatsheet)
 
 ###UserScript
+- [[Settings]] 
 - [[Writing rules]] 
 - [[API]]
 
