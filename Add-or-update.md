@@ -1,5 +1,7 @@
 ![https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/img/header.png](https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/header.png)
 
+#Browser extension
+
 ##AakList URL
 <pre>https://raw.github.com/reek/anti-adblock-killer/master/anti-adblock-killer-filters.txt</pre>
 
@@ -21,7 +23,7 @@
 - Update
   <pre>Options -> 3rd-party-filters -> Update now</pre>
 
-##AdGuard AdBlocker (browser extension)
+##AdGuard AdBlocker
 - Add
   <pre>Settings -> Ad blocker -> All filters -> Other -> Enable AakList -> Save changes</pre>
 - Update
