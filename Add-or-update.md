@@ -21,7 +21,7 @@
 - Update
   <pre>Options -> 3rd-party-filters -> Update now</pre>
 
-##AdGuard Adblocker (browser extension)
+##AdGuard AdBlocker (browser extension)
 - Add
   <pre>Settings -> Ad blocker -> All filters -> Other -> Enable AakList -> Save changes</pre>
 - Update
