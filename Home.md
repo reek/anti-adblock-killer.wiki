@@ -1,5 +1,10 @@
 ![https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/img/header.png](https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/header.png)
 
+
+###Installation
+- [[Mobile]]
+- [Computer](https://github.com/reek/anti-adblock-killer#instruction)
+
 ###FilterList
 - [[Add or update]]
 - [[Add filter]]
