@@ -1,7 +1,7 @@
 ![https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/img/header.png](https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/header.png)
 
 
-###Instal
+###Install
 - [[Mobile]]
 - [Computer](https://github.com/reek/anti-adblock-killer#instruction)
 
