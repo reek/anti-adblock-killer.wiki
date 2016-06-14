@@ -7,12 +7,12 @@ Options -> Customize -> Manually edit your filters
 
 ##AdBlock Plus
 <pre>
-Options -> Add your own filters
+Filter preferences... (Ctrl + Shift + E) -> "Custom filters" tab -> Add filter
 </pre>
 
 ##uBlock Origin
 <pre>
-Filter preferences... (Ctrl + Shift + E) -> "Custom filters" tab -> Add filter
+Options -> My filters
 </pre>
 
 ##AdGuard AdBlocker (browser extension)
