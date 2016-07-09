@@ -3,7 +3,7 @@
 ## /!\ IMPORTANT /!\
 > This guide will help you formulate your report, the information you provide to me will allow me to more easily identify and correct the problems. Thank you in advance for your contribution.
 
-## Before
+## Before posting anything
 * [See](https://github.com/reek/anti-adblock-killer/issues) open issues
 * [See](https://github.com/reek/anti-adblock-killer#help) help
 
@@ -21,11 +21,11 @@
 ## Example
 
 ##### Title
-<pre>antiblock.org</pre>
+<pre>example.com</pre>
 
 ##### Message
 <pre>
-http://antiblock.org/?p=v3&amp;demo
+http://tinyurl.com/qecfa7w
 http://imgur.com/pZHKqXy
 Mozilla Firefox
 Greasemonkey
