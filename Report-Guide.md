@@ -18,7 +18,7 @@
 6. Your filterlists
 
 
-## Example
+## Request syntax
 
 ##### Title
 <pre>example.com</pre>
