@@ -21,7 +21,7 @@
 ## Example
 
 ##### Title
-<pre>example.com</pre>
+<pre>tinyurl.com</pre>
 
 ##### Message
 <pre>
