@@ -4,14 +4,14 @@
 > This guide will help you formulate your report, the information you provide to me will allow me to more easily identify and correct the problems. Thank you in advance for your contribution.
 
 ## Before posting
-* [See](https://github.com/reek/anti-adblock-killer/issues) open issues
-* [See](https://github.com/reek/anti-adblock-killer#help) help
+* [See](https://github.com/reek/anti-adblock-killer/issues) search if the issue has already been reported.
+* [See](https://github.com/reek/anti-adblock-killer#help) do some checking
 
 ## Require
 1. Link page contains anti-adblock
 2. One screenshot
  1. Take screenshot on: [windows](http://www.7tutorials.com/how-use-snipping-tool) or [others](http://www.take-a-screenshot.org/)
- 2. Host screenshot on: [Imgur](http://imgur.com/) or [Imgbox](http://imgbox.com/)
+ 2. Host screenshot on: [Imgur](http://imgur.com/) or [Imgbox](http://imgbox.com/) of Github File attachments
 3. Your browser
 4. Your script manager
 5. Your adblocker
