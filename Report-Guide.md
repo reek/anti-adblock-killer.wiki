@@ -21,12 +21,11 @@
 ## Example
 
 ##### Title
-<pre>tinyurl.com</pre>
+<pre>mediafire.com</pre>
 
 ##### Message
 <pre>
-http://tinyurl.com/qecfa7w
-http://imgur.com/pZHKqXy
+http://www.mediafire.com/file/lk55ourg4zjp4rh/bash-101-hacks.pdf
 Mozilla Firefox
 Greasemonkey
 Adblock Plus
