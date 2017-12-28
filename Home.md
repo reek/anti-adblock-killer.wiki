@@ -1,7 +1,11 @@
 ![https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/img/header.png](https://raw.githubusercontent.com/reek/anti-adblock-killer/gh-pages/images/header.png)
 
+# Notice
 
-# Install
+_**This project has been abandoned & discontinued by the dev since November 2016, please uninstall the userscript and everything associated with this project.**_
+
+
+~# Install
 - [[Mobile]]
 - [Computer](https://github.com/reek/anti-adblock-killer#instruction)
 
@@ -18,4 +22,4 @@
 
 # Report
 - [Basic](https://github.com/reek/anti-adblock-killer/wiki/Report-Guide)
-- [Advanced](https://github.com/reek/anti-adblock-killer/wiki/Report-Guide-Advanced)
+- [Advanced](https://github.com/reek/anti-adblock-killer/wiki/Report-Guide-Advanced)~
