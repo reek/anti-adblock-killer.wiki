@@ -5,7 +5,7 @@
 _**This project has been abandoned & discontinued by the dev since November 2016, please uninstall the userscript and everything associated with this project.**_
 
 
-~# Install
+~~# Install
 - [[Mobile]]
 - [Computer](https://github.com/reek/anti-adblock-killer#instruction)
 
@@ -22,4 +22,4 @@ _**This project has been abandoned & discontinued by the dev since November 2016
 
 # Report
 - [Basic](https://github.com/reek/anti-adblock-killer/wiki/Report-Guide)
-- [Advanced](https://github.com/reek/anti-adblock-killer/wiki/Report-Guide-Advanced)~
+- [Advanced](https://github.com/reek/anti-adblock-killer/wiki/Report-Guide-Advanced)~~
