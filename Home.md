@@ -1,1 +1,1 @@
-Welcome to the anti-adblock-killer wiki!
+https://github.com/reek/anti-adblock-killer/wiki/AAK-Dead-and-Discontinued
