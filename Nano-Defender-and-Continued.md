@@ -1,4 +1,4 @@
-This project has been continued by `@jspenguin2017` since 2017, please uninstall the AAK userscript/filterlist and install the `Nano Defender`.
+This project has been continued by `@jspenguin2017` since 2017, please uninstall the AAK userscript/filterlist and install the `Nano Defender`
 
 ND with uBlock Origin
 ```
