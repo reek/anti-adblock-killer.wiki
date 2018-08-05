@@ -1,1 +1,1 @@
-[AAK Dead and Discontinued](https://github.com/reek/anti-adblock-killer/wiki/AAK-Dead-and-Discontinued)
+[Anti-Adblock-Killer is already and discontinued](https://github.com/reek/anti-adblock-killer/wiki/AAK-Dead-and-Discontinued)
