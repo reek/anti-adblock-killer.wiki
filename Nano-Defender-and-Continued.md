@@ -12,5 +12,5 @@ https://github.com/jspenguin2017/uBlockProtector/releases
 
 ND for Firefox
 ```
-https://github.com/LiCybora/NanoDefenderFirefox/releases/
+https://github.com/LiCybora/NanoDefenderFirefox/releases
 ```
