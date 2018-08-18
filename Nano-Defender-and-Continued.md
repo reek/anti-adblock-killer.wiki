@@ -14,3 +14,5 @@ ND for Firefox
 ```
 https://github.com/LiCybora/NanoDefenderFirefox/releases
 ```
+
+ND is NOT related or affiliated with uBlock Origin in any way, keep support questions on the ND repository only.
