@@ -1,1 +1,0 @@
-Windows Central and related websites detect adblocker extensions.
