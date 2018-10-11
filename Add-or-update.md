@@ -1,1 +1,1 @@
-https://cryptomininggame.com
+Use the link below:
