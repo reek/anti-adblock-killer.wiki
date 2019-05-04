@@ -1,1 +1,0 @@
-it says "Disable your ad blocker to receive free Krunkies."
