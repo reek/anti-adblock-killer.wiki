@@ -1,1 +1,0 @@
-so mangarock.com is a comic/manga reading site. unfortunately ad-blocker and anti-ad-blocker doesnt work here. if you have any solution please do something about it. the site wont work if there is an ad blocker even with aak
