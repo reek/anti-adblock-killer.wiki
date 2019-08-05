@@ -1,1 +1,1 @@
-https://www.webcafe.bg/
+https://www.abqjournal.com
