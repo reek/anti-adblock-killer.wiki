@@ -1,5 +1,7 @@
 greetings,
 
 https://behealthyfeed.com links "Please disable Adblock to proceed to the destination page." error.
+
 https://igg-games.com/ "Please support us by disabling Adblock..."
+
 http://bobsburgers.fox-fan.tv/series.php?id=1001  "to start watching please turn off adblock" 
