@@ -8,4 +8,4 @@ http://bobsburgers.fox-fan.tv/series.php?id=1001  "to start watching please turn
 
 https://www.gamesradar.com/ "Please consider disabling your adblocker to help support original journalism on GamesRadar+."
  
-https:natemat.pl - blocking by https://adquesto.com
+https://natemat.pl - blocking by https://adquesto.com
