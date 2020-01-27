@@ -11,3 +11,7 @@ https://www.gamesradar.com/ "Please consider disabling your adblocker to help su
 https://natemat.pl - blocking by https://adquesto.com
 
 https://megaup.net/ - "DISABLE ADBLOCK" (Please supporting us by disabling your ad blocker)
+
+https://rethmic.com/ — doesn't work at all, it still refuses to show a proper page even after me taking all the steps.
+
+https://www.learningcrux.com/ — working just fine.
