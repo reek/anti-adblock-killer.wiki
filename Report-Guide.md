@@ -16,4 +16,4 @@ https://rethmic.com/ — doesn't work at all, it still refuses to show a proper 
 
 https://www.learningcrux.com/ — working just fine.
 
-https://www.darmowetv.pl/ - fount out adblock
+https://www.darmowetv.pl/ - fount out adblock/fixed
