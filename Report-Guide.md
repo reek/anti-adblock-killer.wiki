@@ -15,3 +15,5 @@ https://megaup.net/ - "DISABLE ADBLOCK" (Please supporting us by disabling your 
 https://rethmic.com/ — doesn't work at all, it still refuses to show a proper page even after me taking all the steps.
 
 https://www.learningcrux.com/ — working just fine.
+
+https://www.darmowetv.pl/ - fount out adblock
