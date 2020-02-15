@@ -3,3 +3,4 @@ https://www.capital.fr
 https://raw.github.com/reek/anti-adblock-killer/master/anti-adblock-killer-filters.txt
 www.investing.com
 https://www.wurstclient.net
+www.indavideo.hu
