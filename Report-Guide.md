@@ -19,3 +19,5 @@ https://www.learningcrux.com/ — working just fine.
 https://www.darmowetv.pl/ - fount out adblock/fixed
 
 https://tubidy.mobi/ - Our website is made possible by displaying online advertisements to our visitors. Please disable your ad blocker and try again. NOTE: you have to actually search or visit a page for the error to show.
+
+https://aternos.org/server - Shows the message: "You are using an adblocker!"
