@@ -19,3 +19,5 @@ https://www.learningcrux.com/ — working just fine.
 https://www.darmowetv.pl/ - fount out adblock/fixed
 
 https://tubidy.mobi/ - Our website is made possible by displaying online advertisements to our visitors. Please disable your ad blocker and try again. NOTE: you have to actually search or visit a page for the error to show.
+
+https://www.forbes.com/sites/kevinmurnane/2018/07/10/which-smartphone-has-the-fastest-charging-technology/#5ab9b6222961 - Forbes (any article) "Please help us continue to provide you with free, quality journalism by turning off your ad blocker on our site." Using Adblock Plus on Chrome
