@@ -16,6 +16,12 @@ https://rethmic.com/ — doesn't work at all, it still refuses to show a proper 
 
 https://www.learningcrux.com/ — working just fine.
 
+Hello.
+Adguard is very good. Very convenient. I have been using it for a long time and it has helped me jump annoying shorteners many times. I recently came across two pages that detect the adguard and I would appreciate it if you could solve it by improving this very good program.
+https://exe.io/V3s8Ies
+https://hackstore.co/qg7NlIND
+https://www.tecnotutoshd.net/
+
 https://www.darmowetv.pl/ - fount out adblock/fixed
 
 https://tubidy.mobi/ - Our website is made possible by displaying online advertisements to our visitors. Please disable your ad blocker and try again. NOTE: you have to actually search or visit a page for the error to show.
