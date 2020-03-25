@@ -4,3 +4,4 @@ https://raw.github.com/reek/anti-adblock-killer/master/anti-adblock-killer-filte
 www.investing.com
 https://www.wurstclient.net
 www.indavideo.hu
+https://www.viki.com/
