@@ -1,3 +1,5 @@
+https://www.pandora.com/ - "Ad Blocker is on... To prevent playback issues you’ll need to whitelist Pandora. Ads on Pandora support the artists you love and keep Pandora free." - this prevents any music from playing.
+
 greetings,
 
 https://behealthyfeed.com links "Please disable Adblock to proceed to the destination page." error.
