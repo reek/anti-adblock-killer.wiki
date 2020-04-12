@@ -1,3 +1,5 @@
+https://gaypornhdfree.to and https://gaypornhdfree.com get redirected to https://gaypornhdfree.to/?alobaidi_detect_adblock=true https://gaypornhdfree.com/?alobaidi_detect_adblock=true even with the script.  It even happens when you are on the page already, it is loaded, and you turn on the adblocker (adblock plus and built in Opera adblocker)
+
 https://www.pandora.com/ - "Ad Blocker is on... To prevent playback issues you’ll need to whitelist Pandora. Ads on Pandora support the artists you love and keep Pandora free." - this prevents any music from playing.
 
 greetings,
