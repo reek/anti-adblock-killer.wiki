@@ -34,3 +34,8 @@ https://www.forbes.com/sites/kevinmurnane/2018/07/10/which-smartphone-has-the-fa
 
 https://uktvplay.uktv.co.uk/shows/*/watch-online
 Prevents watching of shows with adblock
+
+https://sharpen.design/
+Sharpen can't work as intended while using an ad-blocker
+Certain features are affected by the use of an ad-blocker, which causes our database and your experience to get out of sync.
+Please whitelist our site, and refresh Sharpen, to remove this message.
