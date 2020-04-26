@@ -39,3 +39,6 @@ https://sharpen.design/
 Sharpen can't work as intended while using an ad-blocker
 Certain features are affected by the use of an ad-blocker, which causes our database and your experience to get out of sync.
 Please whitelist our site, and refresh Sharpen, to remove this message.
+
+https://www.apkonline.net - Trying out their online android emulator for fun at get this message below:
+We notice you're using an adblocker. We run this emulator for you in a lot of servers but we can't do that for free. Please whitelist this website. 
