@@ -1,3 +1,2 @@
 - [Home](https://github.com/reek/anti-adblock-killer/)
-- [AAK Dead and Discontinued](https://github.com/reek/anti-adblock-killer/wiki/AAK-Dead-and-Discontinued)
-- [Nano Defender](https://github.com/reek/anti-adblock-killer/wiki/Nano-Defender)
+- [Alternative: uBlock Origin w/ Nano Defender](https://github.com/reek/anti-adblock-killer/wiki/Nano-Defender)
