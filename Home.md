@@ -1,6 +1,4 @@
-# Notice
-
-## This project has been **abandoned** & **discontinued**.
+# This project has been **abandoned** & **discontinued**.
 
 There has been no activity by the author [since November 2016](https://github.com/reek/anti-adblock-killer/commits/master).
 
