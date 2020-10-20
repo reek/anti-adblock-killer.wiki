@@ -1,2 +1,2 @@
 - [Home](https://github.com/reek/anti-adblock-killer/)
-- [Alternative: uBlock Origin w/ Nano Defender](https://github.com/reek/anti-adblock-killer/wiki/Nano-Defender)
+
