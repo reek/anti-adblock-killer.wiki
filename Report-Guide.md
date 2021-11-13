@@ -7,3 +7,5 @@ https://zamundatv.com/
 https://filmisub.com/
 
 https://www.mathrubhumi.com/
+
+https://ru.investing.com/
