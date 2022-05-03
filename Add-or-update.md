@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
 ! Title: AakList (Anti-Adblock Killer)
 ! Author: Reek | http://reeksite.com/
-! Version: 10.0
-! Expires: 1 days
+! Version: 10.2
+! Expires: Never
 ! License: https://creativecommons.org/licenses/by-sa/4.0/
 ! Homepage: https://github.com/reek/anti-adblock-killer/
 ! Twitter: https://twitter.com/antiadbkiller
