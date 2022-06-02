@@ -12,6 +12,7 @@
 ! WritingRules: https://adblockplus.org/filters
 ! RedundantRules: https://arestwo.org/famlam/redundantRuleChecker.html
 ! RegExpVisualizer http://www.regexper.com/
+! open3dmodel https://open3dmodel.com/
 !
 ! ----- Anti-Adblockers ------------------------------------------------------------------------------------------------------------------- !
 !
