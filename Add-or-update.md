@@ -18,6 +18,7 @@
 !
 ! ----- Generic ----- !
 !
+! open3dmodel https://open3dmodel.com/
 ! TryMask.com
 ! https://trymask.com/ (home)
 ! http://www.getgrubbing.com/ (demo)
