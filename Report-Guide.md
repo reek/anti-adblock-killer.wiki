@@ -1,3 +1,5 @@
+https://www.jn.pt/justica/advogado-da-familia-do-trabalhador-atropelado-na-a6-quer-cabrita-no-banco-dos-reus--14938095.html
+
 https://www.atresplayer.com/directos/lasexta/ 
 
 https://blockadblock.com/
