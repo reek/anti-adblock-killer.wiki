@@ -12,4 +12,6 @@ https://www.mathrubhumi.com/
 
 https://ru.investing.com/
 
-## https://www.footyheadlines.com/
+https://www.footyheadlines.com/
+
+https://dropgalaxy.com
