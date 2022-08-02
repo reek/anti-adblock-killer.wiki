@@ -15,3 +15,5 @@ https://ru.investing.com/
 https://www.footyheadlines.com/
 
 https://dropgalaxy.com
+
+https://www.kanald.com.tr
