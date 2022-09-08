@@ -16,5 +16,6 @@ https://www.footyheadlines.com/
 
 https://dropgalaxy.com
 
-https://soft98.ir/
 https://www.kanald.com.tr
+
+https://soft98.ir/
