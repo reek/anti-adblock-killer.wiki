@@ -1,4 +1,4 @@
-https://hax.co.id/dual-stack-vpn/
+https://hax.co.id/vps-info
 
 https://collider.com/
 
