@@ -1,1 +1,0 @@
-https://aternos.org/server/
