@@ -1,1 +1,1 @@
-[https://github.com/reek/anti-adblock-killer/wiki](Home)
+[Home](https://github.com/reek/anti-adblock-killer/wiki)
