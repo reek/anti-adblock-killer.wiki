@@ -1,1 +1,0 @@
-Is anti adblocker killer possible for iOS?
