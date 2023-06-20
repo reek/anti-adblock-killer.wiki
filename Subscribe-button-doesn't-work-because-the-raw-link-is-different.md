@@ -1,3 +1,0 @@
-atleast change it to
-
-https://raw.githubusercontent.com/reek/anti-adblock-killer/master/anti-adblock-killer-filters.txt
