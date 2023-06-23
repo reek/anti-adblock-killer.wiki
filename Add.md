@@ -1,1 +1,0 @@
-abp:subscribe?location=https://raw.github.com/reek/anti-adblock-killer/master/anti-adblock-killer-filters.txt&title=AakList%20(Anti-Adblock%20Killer)
