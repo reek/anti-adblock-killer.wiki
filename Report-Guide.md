@@ -1,1 +1,0 @@
-https://all3dp.com/2/gridfinity-simply-explained/
