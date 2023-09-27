@@ -1,1 +1,0 @@
-https://www.rjno1.com/mailmaster-portable/
